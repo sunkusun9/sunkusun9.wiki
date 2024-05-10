@@ -2,11 +2,19 @@ Kaggle에서 데이터 분석을 배우는 사람들을 위해 시리즈로 제�
 
 부담없이 다양한 방법을 시도해볼수 있고, 다른 Kaggler들의 접근 방법들을 알아 볼 수 있는 공간입니다.
 
-4. [Regression with an Abalone Dataset](https://www.kaggle.com/competitions/playground-series-s4e4)
+연습했던 사항을 정리해봅니다.
+
+## 4. [Regression with an Abalone Dataset](https://www.kaggle.com/competitions/playground-series-s4e4)
 
 UCI Repository에 있는 Abalone 데이터셋을 모티브로 만들어진 competition 입니다. 
 
-Lesson Learned
+반복적인 실험을 기록할 수 있는 루틴을 연구하기 시작했습니다. 
+
+Kaggle competition을 통해 데이터 처리 과정을 효율화하기 위한 루틴과,
+
+Stacking 기반의 모델을 빠르고 효율적으로 만들어 가기 위한 연구를 해나갈 예정입니다.
+
+**Lesson Learned**
 
 - Kaggle에서 랭킹이 처지면 분석 노트를 처다보지도 않고 닫아 버리고 잊었지만, 처음으로 왜 처참한 점수를 받게 된지를 처음으로 분석하기 시작했고, 중요한 깨달음을 얻게 됐습니다. ← 내 부족함을 받아 들이기 시작하면 기존에 볼 수 없는 것을 볼 수 있지 않을 까... 
 
@@ -25,6 +33,5 @@ Lesson Learned
 데이터셋의 구성을 너무 많이 바꿔, CV 상의 학습 내용과 전체 train 셋에 대한 학습의 내용의 차이가 커서,
 
 CV 상의 결과가 일반성을 잃게 되었다는 것을 알 수 있었습니다. 
-
 
 
