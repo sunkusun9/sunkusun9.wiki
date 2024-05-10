@@ -35,3 +35,5 @@ Stacking 기반의 모델을 빠르고 효율적으로 만들어 가기 위한 �
 CV 상의 결과가 일반성을 잃게 되었다는 것을 알 수 있었습니다. 
 
 
+5. [Regression with a Flood Prediction Dataset](https://www.kaggle.com/competitions/playground-series-s4e5)
+
