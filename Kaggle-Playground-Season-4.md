@@ -103,3 +103,10 @@ target과의 빈도수 기반의 target encoding으로 범주형 변수를 변�
 
 복합 범주화 설정은 'combinations_ctr'으로 제어할 수 있고, 'combinations_ctr' : list() 이렇게 비어 있는 리스트를 전달하여 비활성화 할 수 있습니다.
 
+Annual Premium 변수는 연속형 변수 있데, 이 변수의 특징은 Previously_Insured 에 따라 target 변수와 다른게 양상을 보이는 상호 작용이 있는 특징이 있습니다.
+
+Previously_Insured는 또한  Vehicle_Damage, Vehicle_Age 등과 연관성이 있습니다.
+
+결정 트리 계열의 모델이 이 데이터셋의 패턴을 뽑아내는 데에는 연속형 변수가 상호작용을 하고 있다는 점이였는데요. 
+
+이를 모델링 하는 데는 범주형으로 처리하는 것이 더 적합한 것으로 판단됩니다.
