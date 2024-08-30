@@ -76,3 +76,30 @@ Kaggle에서 다른 분석가들의 결과를 제작한 모델과 Blending하는
 1위 했던 사람의 루틴은 Boosting 모델의 interaction 수준을 달리하여 여러 개의 Boosting 모델을 만드는 접근법을 사용했는데요, 
 
 이전에 제가 S4E4에서 구사했던 방법과 유사함을 알 수 있었는데요. 왜 이번에 이런 시도를 하지 않았는지...
+
+## 7. [Binary Classification of Insurance Cross Selling](https://www.kaggle.com/competitions/playground-series-s4e7)
+
+이번 Competition은 다른 일정이 너무 많아 제출을 하지 못하고 끝난후에 이번 과제에서 연구를 한 내용을 정리해봅니다.
+
+이번 Competition에서 눈에 띤 점은, Catboost가 LightGBM, XGBoost보다 월등히 좋은 결과를 보였다는 점인데요. 아무리 LightGBM을 
+
+튜닝해도 Catboost의 성능을 내지는 못했습니다. 
+
+그래서 Catboost의 어떤 점이 좋은 성능 보였는지 리서치를 해보았습니다.
+
+Catboost는 내부적으로 범주형 변수를 다루는 기능이 있는데요, 
+
+[Transforming categorical features to numerical features](https://catboost.ai/en/docs/concepts/algorithm-main-stages_cat-to-numberic)
+
+에 기법이 잘 서술 되어 있습니다.
+
+핵심을 짚어보면, One-hot-encoding 방식은 255개 범주값 이내에서만 작동을 하고, 그 이상이 되면 target 클래스 또는 연속형 값은 구간회여 
+
+target과의 빈도수 기반의 target encoding으로 범주형 변수를 변환 시킵니다. 또한 여러 변수를 조합한 복합 속성을 만들어 target encoding을 
+
+하도록 되었는데요. 이 복합 범주화 기능이 CatBoost가 다른 Boosting 보다 더 좋은 결과를 보여 주는 것으로 판단 됩니다. 
+
+이점은 CatBoost에서 복합 범주화 기능을 비활성화 시키면 성능이 상당히 떨어진다는 점에서 이렇게 판단했습니다. 
+
+복합 범주화 설정은 'combinations_ctr'으로 제어할 수 있고, 'combinations_ctr' : list() 이렇게 비어 있는 리스트를 전달하여 비활성화 할 수 있습니다.
+
