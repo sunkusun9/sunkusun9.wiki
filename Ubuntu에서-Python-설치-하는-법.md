@@ -24,4 +24,3 @@ cd Python-3.12.6
 make -j 4
 make altinstall
 ```
-```
