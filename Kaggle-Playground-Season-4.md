@@ -111,7 +111,7 @@ target과의 빈도수 기반의 target encoding으로 범주형 변수를 변�
 
 마무리 하려고 합니다. 결과는 만족스럽지 않지만 상위권 솔루션은 70~80개의 모델을 스태킹한 것이고, 각각이 규모가 큰 모델이라 연산 자원을 많이 소모해야만 0.897 대를 뽑아 낼 수 있네요.
 
-# 8. Binary Prediction of Poisonous Mushrooms
+## 8. Binary Prediction of Poisonous Mushrooms
 
 이 과제에서는 Matthews correlation coefficient 라는 지표를 사용했는데요 TP, TN 뿐만아니라  FP, FN 간의 균형이 맞아야 좋은 결과를 얻을 수 있습니다.
 
