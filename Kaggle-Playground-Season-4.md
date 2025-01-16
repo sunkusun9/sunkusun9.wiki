@@ -77,6 +77,25 @@ Kaggle에서 다른 분석가들의 결과를 제작한 모델과 Blending하는
 
 이전에 제가 S4E4에서 구사했던 방법과 유사함을 알 수 있었는데요. 왜 이번에 이런 시도를 하지 않았는지...
 
+## 6. [Classification with an Academic Success Dataset](https://www.kaggle.com/competitions/playground-series-s4e6)
+
+마감일이 지난 상태에서 EP8과 함께 진행을 했습니다. 
+
+이 과제는 범주형 변수의 정리작업이 필요했었는데요. 
+
+이 과제 또한 전처리 루틴을 sklearn의 TransformMixin에 맞춰서 변경하는 처리 루틴의 변경을 중점으로 진행했습니다. 
+
+상당히 복잡한 루틴에도 이 방법을 접목시키는 데 효과적이었습니다. 
+
+이로써 Machine Learning과 전처리의 효율성을 상당히 개선했다고 생각이 듭니다. 과제를 수행함에 있어 구현의 효율성을 확보하여, 
+
+좀 더 다양한 시도를 할 수 있으리라 생각이 듭니다. 
+
+다음 시도에서는 시각화 루틴을 정리하여 더 간결하고 심플한 노트를 빌드업하는 시도를 통해 효과성을 높혀 보는 시도를 해보고, 
+
+실험을 체계적으로 시도하는 것을 구상해보는 것도 시도할 예정입니다.  멀티태스킹을 여러 모로 시도하고 있는데요. 이에 도움이 되리라 생각됩니다.
+
+
 ## 7. [Binary Classification of Insurance Cross Selling](https://www.kaggle.com/competitions/playground-series-s4e7)
 
 이번 Competition은 다른 일정이 너무 많아 제출을 하지 못하고 끝난후에 이번 과제에서 연구를 한 내용을 정리해봅니다.
