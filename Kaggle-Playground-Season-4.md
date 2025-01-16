@@ -111,5 +111,30 @@ target과의 빈도수 기반의 target encoding으로 범주형 변수를 변�
 
 마무리 하려고 합니다. 결과는 만족스럽지 않지만 상위권 솔루션은 70~80개의 모델을 스태킹한 것이고, 각각이 규모가 큰 모델이라 연산 자원을 많이 소모해야만 0.897 대를 뽑아 낼 수 있네요.
 
+# 8. Binary Prediction of Poisonous Mushrooms
+
+이 과제에서는 Matthews correlation coefficient 라는 지표를 사용했는데요 TP, TN 뿐만아니라  FP, FN 간의 균형이 맞아야 좋은 결과를 얻을 수 있습니다.
+
+이 과제를 이미 끝난 다음에 해서 여기서 중점을 두었던 것은 데이터 분석과 Machine Learning 루틴을 가다듬는 목적으로 시도를 해보았습니다.
+
+기존에 람다 함수 기반의 처리 루틴은 모두 폐기했습니다. Python lambda 함수 자체를 저장하려면, dill 이라는 패키지가 필요했는데, 여기에 버그가 있음을 발견을 했습니다.
+
+Lambda 함수를 저장하는 것은 매우 유용한 기능이지만 보안에 이슈가 있어 꺼려지는 방법이긴합니다.
+
+그래서, Lambda 함수를 저장하는 것고 dill을 사용하는 모든 기능을 폐기하게 되었고, 
+
+sklearn Transformer 로 전처리 과정을 구현하게 사용했습니다.
+
+다양한 시도를 명시적으로, 쉽고 깔끔하게 할 수 있어 기존 Lambda 함수에 비해 유연성은 잃어 버렸지만 체계성을 얻을 수 있었습니다. 
+
+Score 상으로는 좋은 결과를 얻지는 못헀지만, Machine Learning 루틴을 더욱 정제 시켰다는 의미가 있습니다. 
+
+여기서는 범주형 속성의 결합은 level-wise 기반의 Boosting 모델에서 성능 향상이 있을 가능성이 높다는 것입니다.
+
+Depth-wise는 유연하게 Interaction을 반영할수 없는 level-wise는 Interaction을 좀 더 쉽게 반영하게 해주는 범주형 속성의 결합은 
+
+level-wise에 더욱 도움이 되는 요소임을 확인할 수 있었습니다.
+
+1위 솔루션은 80개의 모델의 OOF 결과와 3위 솔루션은 16 Fold Cross Validaition 으로 1000CPU을 사용하여 AutoGluon을 돌려 얻은 앙상블 모델이라고 합니다. 
 
 
