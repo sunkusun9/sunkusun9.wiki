@@ -111,9 +111,9 @@ target과의 빈도수 기반의 target encoding으로 범주형 변수를 변�
 
 마무리 하려고 합니다. 결과는 만족스럽지 않지만 상위권 솔루션은 70~80개의 모델을 스태킹한 것이고, 각각이 규모가 큰 모델이라 연산 자원을 많이 소모해야만 0.897 대를 뽑아 낼 수 있네요.
 
-## 8. Binary Prediction of Poisonous Mushrooms
+## 8. [Binary Prediction of Poisonous Mushrooms](https://www.kaggle.com/competitions/playground-series-s4e8)
 
-이 과제에서는 Matthews correlation coefficient 라는 지표를 사용했는데요 TP, TN 뿐만아니라  FP, FN 간의 균형이 맞아야 좋은 결과를 얻을 수 있습니다.
+이 과제에서는 [Matthews correlation coefficient](https://en.wikipedia.org/wiki/Phi_coefficient) 라는 지표를 사용했는데요 TP, TN 뿐만아니라  FP, FN 간의 균형이 맞아야 좋은 결과를 얻을 수 있습니다.
 
 이 과제를 이미 끝난 다음에 해서 여기서 중점을 두었던 것은 데이터 분석과 Machine Learning 루틴을 가다듬는 목적으로 시도를 해보았습니다.
 
@@ -135,6 +135,6 @@ Depth-wise는 유연하게 Interaction을 반영할수 없는 level-wise는 Inte
 
 level-wise에 더욱 도움이 되는 요소임을 확인할 수 있었습니다.
 
-1위 솔루션은 80개의 모델의 OOF 결과와 3위 솔루션은 16 Fold Cross Validaition 으로 1000CPU을 사용하여 AutoGluon을 돌려 얻은 앙상블 모델이라고 합니다. 
+[1위 솔루션](https://www.kaggle.com/competitions/playground-series-s4e8/discussion/531823)은 80개의 모델의 OOF 결과와 [3위 솔루션](https://www.kaggle.com/competitions/playground-series-s4e8/discussion/523656)은 16 Fold Cross Validaition 으로 1000CPU을 사용하여 AutoGluon을 돌려 얻은 앙상블 모델이라고 합니다. 
 
 
