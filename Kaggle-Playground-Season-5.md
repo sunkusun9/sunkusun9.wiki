@@ -88,7 +88,7 @@ Weight Capacity (kg)를 Target Encoding 변환을 사용한 모델과 사용하�
 
 아쉬운 면이 있는 상태에서 종료하고, Playground가 아닌 실제 Competition을 참가하고자 여기서 마무리합니다.
 
-# [Binary Prediction with a Rainfall Dataset](https://www.kaggle.com/competitions/playground-series-s5e3)
+# \[EP3\][Binary Prediction with a Rainfall Dataset](https://www.kaggle.com/competitions/playground-series-s5e3)
 
 강수 여부를 예측하는 이진 분류의 문제이고, 데이터의 순서가 시간순으로 되어 있는 특징을 지닌 데이터 입니다.
 
@@ -122,7 +122,9 @@ Weight Capacity (kg)를 Target Encoding 변환을 사용한 모델과 사용하�
 
 상위 솔루션보다 다른 점을 찾는 다면 GroupKFold를 사용한 점인데, StratifiedKFold로 결정하는데 방법이 문제라고 판단은 들지 않기 때문에
 
-딱히 이 컴피티션에서 잘못했다고 생각을 들지 않습니다. Feature Selection과 Discovery 방법에 대해서 리서치 해볼수 있는 좋은 계기 였습니다.
+딱히 결과는 기대에 못 미쳤지만 이 컴피티션에서 잘못했다고 생각을 들지 않습니다.
+
+Feature Selection과 Discovery 방법에 대해서 리서치 해볼수 있는 좋은 계기 였습니다.
 
 그리고, 이번에는 짧은 시간이지만 실험을 상당히 많이 했는데요, 실험 결과의 관리의 체계성이 중요하다라는 것을 알게 되었어요.
 
@@ -136,12 +138,4 @@ Weight Capacity (kg)를 Target Encoding 변환을 사용한 모델과 사용하�
 
 Machine Learning도 실험 집약적인 분야고 실험을 통해서 많이 발견을 합니다.
 
-다음 컴피티션에서는 일단 이름 부터 체계적으로 실험의 이름 부터 체계적으로 칭하자 부터 시작해보려 합니다.
-
-
-
-
-
-
-
-
+다음 컴피티션에서는 일단 이름 부터 체계적으로 실험의 이름부터 체계적으로 칭하자 부터 시작해보려 합니다.
