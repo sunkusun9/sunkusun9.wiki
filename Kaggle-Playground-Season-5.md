@@ -4,7 +4,7 @@
 
 300위 정도했는데요, 시계열 문제는 아직 배울 것이 많습니다.
 
-[https://www.kaggle.com/competitions/playground-series-s5e1/discussion/560629](1위 솔루션)
+[1위 솔루션](https://www.kaggle.com/competitions/playground-series-s5e1/discussion/560629)
 
 대략의 내용은 저의 접근법과 유사하나, 하나 차이가 나는 것은 판매량이 증가하는 추세르 적용하게 차이가 나고 있네요. 
 
