@@ -156,4 +156,25 @@ level-wise에 더욱 도움이 되는 요소임을 확인할 수 있었습니다
 
 [1위 솔루션](https://www.kaggle.com/competitions/playground-series-s4e8/discussion/531823)은 80개의 모델의 OOF 결과와 [3위 솔루션](https://www.kaggle.com/competitions/playground-series-s4e8/discussion/523656)은 16 Fold Cross Validaition 으로 1000CPU을 사용하여 AutoGluon을 돌려 얻은 앙상블 모델이라고 합니다. 
 
+## 9. [Regression of Used Car Prices](https://www.kaggle.com/competitions/playground-series-s4e9)
+
+머신 러닝 루틴을 가다듬기 위해서, 뒤 늦게 참가해봤습니다. 
+
+범주형 변수의 정리작업이 필요했습니다. 이를 통해 미세하게 성능을 향상시킬 수 있었습니다.
+
+데이터셋이 그리 크지 않아, 여러 개의 XGB, CB, NN, LGB 여러 모델을 퀵하게 만들 수 있었습니다. 
+
+Neural Network를 한 동안 사용하지 않아,  NN을 사용해보았고, 전체적으로 많이 편해졌지만
+
+범주형 변수를 처리함에 있어 조금 더 편하게 접근할 수 있는 여지가 보입니다. 
+
+XGB의 categorical feature를 XGB에서 처리하게 끔하는 루틴 테스트를 마쳤습니다. 더 편하게 쓸 수 있을 듯합니다.
+
+[1위](https://www.kaggle.com/competitions/playground-series-s4e9/discussion/537052)가 작성한 솔루션은 매우 어설펐습니다. 이 Competition에서의 핵심은 앙상블이었는데, 
+
+아무리 봐도 다른 솔루션을 블렌딩하다가 운좋게 1위를 한 걸로 밖에 해석이 안됩니다.
+
+[2위](https://www.kaggle.com/competitions/playground-series-s4e9/discussion/537349) 는 차라리 다른 사람 솔루션을 가지고 Blending 했다고 했다고 하고 
+
+[3위](https://www.kaggle.com/competitions/playground-series-s4e9/discussion/537029) 는 10여명의 사람의 솔루션을 앙상블했다고 합니다.
 
