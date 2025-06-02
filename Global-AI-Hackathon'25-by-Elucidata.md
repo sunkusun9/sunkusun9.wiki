@@ -40,3 +40,10 @@
 
 이번 Competition의 가장 큰 수확인 것 같습니다.
 
+고맙게도 자신의 솔루션을 공개한 사람이 있습니다.
+
+[10위의 솔루션](https://www.kaggle.com/competitions/el-hackathon-2025/discussion/579768)
+
+slide 간의 격차를 줄이는 정규화 스킬을 썼네요...
+
+내용상으로는 기본적인 것인데, 기본을 생각해내지 못했네요.
