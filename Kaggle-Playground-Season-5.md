@@ -1,3 +1,4 @@
+https://claude.ai/magic-link#ff7b102d98a178b08279edb5b36e3996:aXRjb24xQG11bHRpY2FtcHVzLmNvLmty
 # \[EP1\][Forecasting Sticker Sales](https://www.kaggle.com/competitions/playground-series-s5e1)
 
 오랜만에 나온 시계열 데이터입니다. 상점별, 국가별 상품의 판매량을 맞추는 문제입니다. 
