@@ -199,3 +199,16 @@ sgml의 기능을 추가해봐야겠습니다.
 
 더 정제가 되면 생성형 AI를 활용하여 분석 코드를 만드는 것을 시도해보려고 합니다.
 모델 관리 루틴을 보강하면 연구를 해봐야겠어요.
+
+# \[EP6\][Predict Calorie Expenditure](https://www.kaggle.com/competitions/playground-series-s5e5/overview)
+
+여러 모델 실험을 체계적으로 하는 것을 연구습니다. 기존 보다 더 많은 모델을 만들었는데요. 
+지금에 있는 교차 검증 결과를 저장해두는 체계를 좀 더 고도하해야 겠다는 생각이 들었습니다. 너무 무겁네요.
+[1위 솔루션](https://www.kaggle.com/competitions/playground-series-s5e6/writeups/chris-deotte-1st-place-fast-gpu-experimentation-wi)은 이번에도 
+GPU의 연산 능력을 앞세운 Hill Climbing 앙상블이었네요.
+
+# \[EP11\][Predicting Loan Payback](https://www.kaggle.com/competitions/playground-series-s5e11)
+
+그 동안 너무 힘든 프로젝트 때문에 참여하지 못했는데요. 다시 시작합니다.
+
+여기서는 sgml의 방향성을 바꿔보려합니다. 좀 더 많은 실험을 효과적으로 하기 위한 방향으로 하려 합니다. 
